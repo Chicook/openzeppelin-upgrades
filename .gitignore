@@ -8,6 +8,6 @@ build
 *.tgz
 .nyc_output
 coverage
-.env
 /examples
 package-lock.json
+config.bat
